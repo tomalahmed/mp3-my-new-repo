@@ -5,8 +5,89 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spotify</title>
     <link rel="stylesheet" href="./styles.css">
+    <script src="https://kit.fontawesome.com/adc6d5d0c0.js" crossorigin="anonymous"></script>
 </head>
 <body>
+    <!-- logo -->
+    <div class="logo">
+        <img src="./assets/Spotify_Full_Logo_RGB_White.png" alt="Spotify Logo" class="logo-img">
+    </div>
+    <div class="container">
+        <!-- Sidebar (Left) -->
+
+        <aside class="sidebar-left">
+            <div class="nav-section">
+                <a href="#" class="nav-item active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Search</span>
+                </a>
+            </div>
+
+            <div class="library-section">
+                <div class="library-header">
+                    <div class="lib-title" title="Collapse Your Library">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Your Library</span>
+                    </div>
+                    <div class="lib-actions">
+                        <button class="icon-btn" title="Create playlist or folder"><i
+                                class="fa-solid fa-plus"></i></button>
+                        <button class="icon-btn" title="Show more"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="filter-pills">
+                    <button class="pill small">Playlists</button>
+                    <button class="pill small">Artists</button>
+                    <button class="pill small">Albums</button>
+                </div>
+
+                <div class="search-recent">
+                    <button class="icon-btn search-mini"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    <div class="recent-text">Recents <i class="fa-solid fa-list"></i></div>
+                </div>
+
+                <ul class="library-list">
+                    <li class="lib-item active">
+                        <div class="lib-thumb gradient-heart">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <div class="lib-info">
+                            <span class="lib-name">Liked Songs</span>
+                            <span class="lib-desc">Playlist • 48 songs</span>
+                        </div>
+                    </li>
+                    <li class="lib-item">
+                        <img src="./assets/icon.warfaze.jpg" alt="Warfaze" class="lib-thumb circle">
+                        <div class="lib-info">
+                            <span class="lib-name">Warfaze</span>
+                            <span class="lib-desc">Artist</span>
+                        </div>
+                    </li>
+                    <li class="lib-item">
+                        <img src="./assets/icon lingking park.png" alt="LP" class="lib-thumb circle">
+                        <div class="lib-info">
+                            <span class="lib-name">Linkin Park</span>
+                            <span class="lib-desc">Artist</span>
+                        </div>
+                    </li>
+                    <li class="lib-item">
+                        <div class="lib-thumb icon-box"><i class="fa-solid fa-music"></i></div>
+                        <div class="lib-info">
+                            <span class="lib-name">Heavy Metal 2024</span>
+                            <span class="lib-desc">Playlist • This playlist is not available</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <div></div>
+
     
 </body>
 </html>
